@@ -1,0 +1,50 @@
+.crypto-list-container {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #00e7ff;
+  border-radius: 10px;
+  padding: 10px;
+  margin-left: 3rem; /*WHEN WE ADD REM IT IS 1REM = 16PX */
+  margin-right: 3rem; /* WHEN WE ADD REM IT IS 1REM = 16PX  */
+}
+
+.crypto-table-header {
+  display: flex;
+  justify-content: space-between;
+  background-color: #092e33;
+  padding: 10px;
+  color: #ffffff;
+  border-radius: 5px;
+}
+.crypto-coin-type {
+  display: flex;
+}
+
+.crypto-values-container {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  color: #ffffff;
+}
+
+.crypto-list {
+  list-style-type: none;
+  padding: 0;
+  color: #ffffff;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .crypto-list-container {
+    margin-left: 1rem;
+    margin-right: 1rem;
+  }
+  .crypto-table-header {
+    /* flex-direction: column; */
+    align-items: center;
+    gap: 10px;
+  }
+  .crypto-values-container {
+    gap: 10px;
+  }
+}

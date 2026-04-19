@@ -1,0 +1,27 @@
+.crypto-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  border-bottom: 1px solid #00e7ff;
+  transition: background-color 0.3s;
+}
+
+.crypto-item:hover {
+  background-color: #092e33;
+}
+
+.crypto-coin-type {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.crypto-values-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 20px;
+}
+.crypto-logo {
+  width: 25px;
+}

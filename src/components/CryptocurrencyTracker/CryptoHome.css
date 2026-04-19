@@ -1,0 +1,18 @@
+.Cryptocurrency-track-app {
+  display: flex;
+  flex-direction: column;
+  background-color: #000000;
+}
+
+.main-CryptocurrencyTracker-heading {
+  text-align: center;
+  color: #00e7ff;
+}
+
+.Crypto-image {
+  width: 100%;
+  margin: 20px 0;
+}
+.loader-container {
+  align-self: center;
+}
