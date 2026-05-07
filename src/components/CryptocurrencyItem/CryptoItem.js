@@ -12,6 +12,7 @@ const CryptocurrencyItem = (props) => {
       </div>
 
       <div className="crypto-values-container">
+    <h1 className="main-heading">Cryto Values<h1>
         <p>{usdValue}</p>
         <p>{euroValue}</p>
       </div>
