@@ -7,7 +7,7 @@ const CryptocurrenciesList = (props) => {
   return (
     <div className="crypto-list-container">
       <div className="crypto-table-header">
-        <p>Coin Type</p>
+        <p className="coinType-heading">Coin Types</p>
         <div className="crypto-values-container">
           <p>USD</p>
           <p>EURO</p>
