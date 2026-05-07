@@ -40,7 +40,7 @@ class CryptocurrencyTracker extends Component {
     return (
       <div className="Cryptocurrency-track-app">
         <h1 className="main-CryptocurrencyTracker-heading">
-          Cryptocurrency Tracker
+          Cryptocurrency Trackers
         </h1>
         <img
           className="Crypto-image"
